@@ -5,7 +5,7 @@
 
 [View on npm](https://www.npmjs.com/package/aegis-aead)
 
-A compact, zero-dependency JavaScript/TypeScript implementation of [AEGIS](https://datatracker.ietf.org/doc/draft-irtf-cfrg-aegis-aead/), a family of fast, secure authenticated encryption algorithms.
+A compact, zero-dependency JavaScript/TypeScript implementation of [AEGIS](https://www.rfc-editor.org/rfc/rfc10032.html), a family of fast, secure authenticated encryption algorithms.
 
 AEGIS provides both encryption with authentication and standalone MAC functionality, with a simple API that makes it hard to misuse.
 
@@ -250,7 +250,7 @@ The library uses the Web Crypto API (`crypto.getRandomValues`) for key/nonce gen
 
 Interoperability:
 
-This library implements the [AEGIS IETF draft specification](https://datatracker.ietf.org/doc/draft-irtf-cfrg-aegis-aead/) and interoperates with any compliant implementation. See the [full list of AEGIS implementations](https://github.com/cfrg/draft-irtf-cfrg-aegis-aead?tab=readme-ov-file#known-implementations).
+This library implements [RFC 10032](https://www.rfc-editor.org/rfc/rfc10032.html) and interoperates with any compliant implementation. See the [full list of AEGIS implementations](https://github.com/cfrg/draft-irtf-cfrg-aegis-aead?tab=readme-ov-file#known-implementations).
 
 ## Browser Example
 
